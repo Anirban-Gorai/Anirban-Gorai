@@ -14,7 +14,7 @@ Standalone photography competition public voting portal built with **Next.js 15 
 - **Fairness & security**: AES-256-GCM encrypted organizer/judge vault with scrypt hashing & lockout, CSRF/Origin guards, idempotent ballots, SHA-256 hash-chained ledger, blind voting mode, seeded shuffle, and live SSE vote counting
 - **Tested & verified**: 41 Vitest tests including 1,000-voter simulations & exact count reconciliation
 
-#### Quick Local Run ([Full Step-by-Step Guide](https://github.com/Anirban-Gorai/convolution-24frames-voting#step-by-step-guide-to-run-locally))
+#### Quick Local Run ([All 9 Ways to Run](https://github.com/Anirban-Gorai/convolution-24frames-voting#every-way-to-run-this-project))
 `ash
 git clone https://github.com/Anirban-Gorai/convolution-24frames-voting.git
 cd convolution-24frames-voting
